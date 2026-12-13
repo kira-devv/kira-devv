@@ -49,7 +49,6 @@ I'm a software engineering student at 1337 (UM6P, 42 Network) who loves building
 
 ---
 
-### 📫 Get in touch
 ### 📬 Connect With Me
 
 <a href="https://www.linkedin.com/in/ahmed-alaoui-dev/">
@@ -61,8 +60,8 @@ I'm a software engineering student at 1337 (UM6P, 42 Network) who loves building
 <a href="https://discordapp.com/users/1254747079595786250">
   <img src="https://img.shields.io/badge/Discord-%235865F2.svg?&style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </a>
+<a href="mailto:ahmedaalaouiii@gmail.com">
+  <img src="https://img.shields.io/badge/Email-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-- 📧 **Email:** [ahmedaalaouiii@gmail.com](mailto:ahmedaalaouiii@gmail.com)
-- 📍 **Location:** Marrakesh, Morocco
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-alaoui-dev/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedaalaouiii@gmail.com)
+📍 Marrakesh, Morocco
