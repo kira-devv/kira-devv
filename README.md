@@ -49,17 +49,7 @@ I'm a software engineering student at 1337 (UM6P, 42 Network) who loves building
 
 ---
 
-### 📬 Connect With Me
-
-<a href="https://www.linkedin.com/in/ahmed-alaoui-dev/">
-  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://x.com/Ahmedalaouii">
-  <img src="https://img.shields.io/badge/X-%23171717.svg?&style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
-<a href="https://discordapp.com/users/1254747079595786250">
-  <img src="https://img.shields.io/badge/Discord-%235865F2.svg?&style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
-<a href="mailto:ahmedaalaouiii@gmail.com">
-  <img src="https://img.shields.io/badge/Email-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+### 📫 Get in touch
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-alaoui-dev/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedaalaouiii@gmail.com)
