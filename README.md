@@ -41,7 +41,7 @@ I'm a software engineering student at 1337 (UM6P, 42 Network) who loves building
 
 | Project | What it is |
 |---|---|
-| **GreenShift** *(in development, private)* | Web app that gives farmers in Morocco simple advice about their fields from NASA satellite and weather data. 10+ data sources, AI plant disease detection, English / French / Arabic. |
+| **GreenShift** *(private)* | Web app that gives farmers in Morocco simple advice about their fields from NASA satellite and weather data. 10+ data sources, AI plant disease detection, English / French / Arabic. |
 | [**MovieShare**](https://github.com/kira-devv/MovieShare) | Social platform for movie fans, built by a team of 5 with a microservices architecture. I was the Product Owner and built the authentication and real-time services. |
 | [**ft_irc**](https://github.com/kira-devv/FT_IRC) | An IRC chat server written from scratch in C++, using socket programming and network protocols. |
 | [**minishell**](https://github.com/kira-devv/minishell) | A Bash-like shell in C: parsing, pipes, redirections, process management and signals. |
