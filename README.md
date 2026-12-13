@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed Alaoui 👋
 
-**Software Engineering Student at 1337 Coding School (UM6P · 42 Network)** · Marrakesh, Morocco
+**Software Engineering Student at 1337 Coding School (UM6P · 42 Network)** · Marrakech, Morocco
 
 I'm a developer who loves building useful products and learning new technologies. I enjoy taking an idea from the first sketch to something people can actually use, and I don't stop at "it works on my machine": I test, dig into problems until I find the real cause, and take ownership of the result.
 
