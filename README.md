@@ -2,7 +2,7 @@
 
 **Software Engineering Student at 1337 Coding School (UM6P · 42 Network)** · Marrakech, Morocco
 
-I'm a developer who loves building useful products and learning new technologies. I enjoy taking an idea from the first sketch to something people can actually use, and I don't stop at "it works on my machine": I test, dig into problems until I find the real cause, and take ownership of the result.
+I'm a software engineering student at 1337 (UM6P, 42 Network) who loves building products that solve real problems, and learning whatever new technology it takes to get there. I enjoy taking an idea from the first sketch to something people can actually use, and I don't stop at "it works on my machine": I test, dig into problems until I find the real cause, and take ownership of the result.
 
 - 🌱 Currently building **GreenShift**, a web app that turns satellite and weather data into simple advice for farmers in Morocco
 - 🎯 Looking for a **6-month end-of-studies internship**
@@ -50,6 +50,19 @@ I'm a developer who loves building useful products and learning new technologies
 ---
 
 ### 📫 Get in touch
+### 📬 Connect With Me
 
+<a href="https://www.linkedin.com/in/ahmed-alaoui-dev/">
+  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://x.com/Ahmedalaouii">
+  <img src="https://img.shields.io/badge/X-%23171717.svg?&style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+<a href="https://discordapp.com/users/1254747079595786250">
+  <img src="https://img.shields.io/badge/Discord-%235865F2.svg?&style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</a>
+
+- 📧 **Email:** [ahmedaalaouiii@gmail.com](mailto:ahmedaalaouiii@gmail.com)
+- 📍 **Location:** Marrakesh, Morocco
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-alaoui-dev/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedaalaouiii@gmail.com)
