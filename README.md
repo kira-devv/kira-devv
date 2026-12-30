@@ -5,7 +5,6 @@
 I'm a software engineering student at 1337 (UM6P, 42 Network) who loves building products that solve real problems, and learning whatever new technology it takes to get there. I enjoy taking an idea from the first sketch to something people can actually use, and I don't stop at "it works on my machine": I test, dig into problems until I find the real cause, and take ownership of the result.
 
 - 🌱 Currently building **GreenShift**, a web app that turns satellite and weather data into simple advice for farmers in Morocco
-- 🎯 Looking for a **6-month end-of-studies internship**
 - 🏆 Board member of the **Competitive Programming Club** at 1337
 
 ---
